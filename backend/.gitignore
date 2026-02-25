@@ -1,0 +1,8 @@
+# Exclude node_modules
+node_modules/
+
+# Exclude environment file
+.env
+
+# Exclude locally persistent database data
+db-data/
